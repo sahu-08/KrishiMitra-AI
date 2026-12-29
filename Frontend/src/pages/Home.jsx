@@ -17,6 +17,7 @@ export default function Home() {
           <Link className="btn ghost" to="/chat">
             Ask the chatbot
           </Link>
+          <Link className="btn ghost" to="/disease">Detect disease</Link>
         </div>
       </div>
 
